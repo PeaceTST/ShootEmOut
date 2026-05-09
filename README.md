@@ -5,7 +5,10 @@ Shoot at different targets at a shooting range to get points for hit ratio. High
 ## Hint
 Shot the walking zombie in the head (of cause).
 
+## Compile
+Needs the <a href="https://codeberg.org/Testaware/Canvas2D" target="_blank" rel="noopener">Canvas2D</a> module-compilations (C2D).
+
 ## Source
 <a href="https://www.purebasic.com/" target="_blank" rel="noopener">PureBasic</a> v6.30 (Windows x86 / x64)
 
-Peace^TST
+<em>Peace^TST</em>
