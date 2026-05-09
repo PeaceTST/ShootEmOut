@@ -1,7 +1,7 @@
 ﻿;*************************************
 ; Shoot Em Out v1.10
 ; Purebasic v6.30 / Canvas2D v1.00
-; 05-05-2026 by Peace^TST / Testaware
+; 09-05-2026 by Peace^TST / Testaware
 ;*************************************
 
 EnableExplicit
@@ -2241,10 +2241,10 @@ EndDataSection
 ; Executable = ShootEmOut_x86.exe
 ; CompileSourceDirectory
 ; IncludeVersionInfo
-; VersionField0 = 1,0,9,0
+; VersionField0 = 1,1,0,0
 ; VersionField2 = Testaware
 ; VersionField3 = Shoot Em Out
-; VersionField4 = 1.09
+; VersionField4 = 1.10
 ; VersionField14 = https://testaware.wordpress.com
 ; VersionField15 = VOS_DOS
 ; AddResource = gfx\Cursor.rc
