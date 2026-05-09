@@ -6,6 +6,6 @@ Shoot at different targets at a shooting range to get points for hit ratio. High
 Shot the walking zombie in the head (of cause).
 
 ## Source
-[Purebasic](https://www.purebasic.com/) v6.30 (Windows x86 / x64)
+<a href="https://www.purebasic.com/" target="_blank" rel="noopener">PureBasic</a> v6.30 (Windows x86 / x64)
 
 Peace^TST
