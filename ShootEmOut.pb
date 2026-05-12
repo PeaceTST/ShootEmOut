@@ -1,7 +1,7 @@
 ﻿;*************************************
 ; Shoot Em Out v1.10
 ; Purebasic v6.30 / Canvas2D v1.00
-; 09-05-2026 by Peace^TST / Testaware
+; 12-05-2026 by Peace^TST / Testaware
 ;*************************************
 
 EnableExplicit
